@@ -1,0 +1,60 @@
+{
+  "top_level_artifacts": 48,
+  "inventory_occurrences": 323,
+  "unique_content_hashes": 209,
+  "duplicate_occurrences": 114,
+  "extract_records": 80213,
+  "extraction_errors": 0,
+  "by_run": {
+    "RUN005": 18,
+    "RUN002": 6,
+    "RUN004": 4,
+    "RUN006": 11,
+    "RUN001": 6,
+    "RUN003": 3
+  },
+  "keywords": [
+    {
+      "phrase": "Global Institutional Research",
+      "support": 2
+    },
+    {
+      "phrase": "Historical Archive Expansion",
+      "support": 2
+    },
+    {
+      "phrase": "Institutional Research Matrix",
+      "support": 2
+    },
+    {
+      "phrase": "Original PDF Link",
+      "support": 2
+    },
+    {
+      "phrase": "Unified Public Research",
+      "support": 2
+    },
+    {
+      "phrase": "LERP Durable Agent Base Class Library",
+      "support": 1
+    },
+    {
+      "phrase": "LERP System of Systems Action Compiler",
+      "support": 1
+    },
+    {
+      "phrase": "LERP 66 Module Class Crosswalk",
+      "support": 1
+    },
+    {
+      "phrase": "Baseline Cross Run Reconciliation",
+      "support": 1
+    },
+    {
+      "phrase": "Global Research Catalog Report",
+      "support": 1
+    }
+  ],
+  "scope": "46 project-named Library search results plus 2 named LERP registers; archive members recursively enumerated. Native project chat and turn census unavailable. Search results may omit differently named files.",
+  "dedupe": "Exact SHA-256 content is extracted once; all observed archive occurrences retain source and hash. Rows are not independent artifact counts."
+}

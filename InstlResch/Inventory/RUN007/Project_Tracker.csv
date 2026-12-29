@@ -1,0 +1,6 @@
+work_item,scope,evidence
+Source inventory,48 recovered top-level files,Top_Level_Artifacts.csv
+Archive expansion,Source-qualified nested file occurrences,Artifact_Inventory.csv
+Content extraction,Structured records and text,Full_Inventory_Extracts.jsonl.gz
+Native chat census,Pending authoritative project roster,Conversation_Leads.txt
+Windows copy,Pending access to C drive,Copy_To_C_Drive.ps1
