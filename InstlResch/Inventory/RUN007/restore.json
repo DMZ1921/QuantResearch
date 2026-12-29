@@ -1,0 +1,27 @@
+{
+  "InstlResch_Inventory_RUN007.zip": {
+    "parts": [
+      "InstlResch_Inventory_RUN007.zip.part-000",
+      "InstlResch_Inventory_RUN007.zip.part-001",
+      "InstlResch_Inventory_RUN007.zip.part-002",
+      "InstlResch_Inventory_RUN007.zip.part-003"
+    ],
+    "sha256": "e9bf4479da2e31fee770cc0eac6146d8ad6e2b04a749746e63cb59ee25a14cd4"
+  },
+  "Source_Files/InstlResch_Global_Searchable_Research_Repository_RUN006.sqlite": {
+    "parts": [
+      "Source_Files/InstlResch_Global_Searchable_Research_Repository_RUN006.sqlite.part-000",
+      "Source_Files/InstlResch_Global_Searchable_Research_Repository_RUN006.sqlite.part-001",
+      "Source_Files/InstlResch_Global_Searchable_Research_Repository_RUN006.sqlite.part-002",
+      "Source_Files/InstlResch_Global_Searchable_Research_Repository_RUN006.sqlite.part-003"
+    ],
+    "sha256": "c3437dcbbbde7c0176ac1d2d17769ba2393b0c0e5195f00cee0a5c5cdb398c67"
+  },
+  "Source_Files/InstlResch_Searchable_Archive_Repository_RUN005_Expansion.sqlite": {
+    "parts": [
+      "Source_Files/InstlResch_Searchable_Archive_Repository_RUN005_Expansion.sqlite.part-000",
+      "Source_Files/InstlResch_Searchable_Archive_Repository_RUN005_Expansion.sqlite.part-001"
+    ],
+    "sha256": "773adc2cc214c5e2922e3efc7afc5611edb4792d7cea0d97f9c34660d774e68b"
+  }
+}

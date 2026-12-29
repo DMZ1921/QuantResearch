@@ -1,0 +1,60 @@
+{
+  "run": "RUN005",
+  "as_of": "2026-12-26",
+  "predecessors": [
+    "RUN001 IRC and LERP",
+    "RUN002 action compiler",
+    "RUN003 convergence",
+    "RUN004 categorized projection",
+    "RUN004 internet discovery"
+  ],
+  "source_scope": {
+    "top_level_files": 21,
+    "mandate_profiles": 9,
+    "native_chat_turn_census": "unverified"
+  },
+  "last_verified": "Cross-run locator/rights reconciliation; source representation fingerprinting; aliases, 30 deltas, review planning, search/export, source manifest and portable replay",
+  "next_local_review": [
+    {
+      "task": "Resolve restriction-vs-render conflict; keep excluded until authorized decision",
+      "priority": 1
+    },
+    {
+      "task": "Recover native chat roster, attachment manifests and exact source IDs",
+      "priority": 2
+    },
+    {
+      "task": "Review publisher/host policy and brand-identity candidates, 141 pairs",
+      "priority": 3
+    },
+    {
+      "task": "Resolve 21 DNP review placements and 16 semantic alias groups",
+      "priority": 4
+    },
+    {
+      "task": "Approve one source-specific, bounded pilot after transport/retention/parser tests",
+      "priority": 5
+    }
+  ],
+  "staged_tasks": {
+    "review_required": 184,
+    "blocked_archive_planning": 95,
+    "unknown_year_cells": 1995
+  },
+  "blocked": [
+    "Complete native chat/turn census",
+    "Native canonical terminology and owner write/readback",
+    "Reviewed operation-level rights",
+    "Approved production transport and parser tests",
+    "Actual original acquisition/hash readback",
+    "Extraction and evidence-qualified full text",
+    "Production service and independent review"
+  ],
+  "live_effects": 0,
+  "no_auto_approval": true,
+  "semantic_data_sha256": "41faad2df6bbc2f13c6c908ab6770c99b7fade295cc27861f7f681294c5dded6",
+  "db_sha256": "92bad442543ff24dbad7a64d6ce8923d10a5be72846753d2c40c93dff0d27e30",
+  "resume": "python3 -m instlresch.successor plan --limit 20; inspect staged review tasks; no live fetch",
+  "endcap_x": "local successor checkpoint established",
+  "endcap_xx": "OPEN — canonical owner and production admission not verified"
+}

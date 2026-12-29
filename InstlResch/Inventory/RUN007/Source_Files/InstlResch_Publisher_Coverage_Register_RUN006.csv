@@ -1,0 +1,223 @@
+﻿publisher_label,query_domains,classification,search_queries,search_observations,total_locator_count,verified_pdf_locator_count,verified_pdf_live_count,new_live_pdf_locator_count,restricted_or_review_count,historical_bands,coverage_state
+Acadian Asset Management,"[""acadian-asset.com""]","[""Quantitative / systematic / factor investing""]",1,7,6,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+African Development Bank,"[""afdb.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,7,7,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Allianz Global Investors,"[""allianzgi.com""]","[""Asset management / capital allocation""]",1,7,6,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Amundi,"[""amundi.com""]","[""Asset management / capital allocation""]",3,28,14,1,1,1,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Aon,"[""aon.com""]","[""Institutional consultants / pension / OCIO""]",1,6,6,4,4,4,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Apollo,"[""apollo.com""]","[""Private credit / alternatives / real assets""]",3,18,12,11,7,3,1,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+AQR,"[""aqr.com""]","[""Quantitative / systematic / factor investing""]",3,28,37,20,7,5,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Ares Management,"[""aresmgmt.com""]","[""Private credit / alternatives / real assets""]",1,7,8,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+arXiv,"[""arxiv.org""]","[""Academic finance / research repositories""]",1,6,5,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Asian Development Bank,"[""adb.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,15,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+AXA Investment Managers,"[""axa-im.com""]","[""Asset management / capital allocation""]",1,6,4,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bain & Company,"[""bain.com""]","[""Private credit / alternatives / real assets""]",3,18,9,9,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Banco Central do Brasil,"[""bcb.gov.br""]","[""Central banks / monetary policy / financial stability""]",1,9,9,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Banco de España,"[""bde.es""]","[""Central banks / monetary policy / financial stability""]",1,10,10,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank for International Settlements Basel Committee,"[""bis.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,17,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of America,"[""bankofamerica.com""]","[""Sell-side / bank economics and strategy""]",1,5,5,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of Canada,"[""bankofcanada.ca""]","[""Central banks / monetary policy / financial stability""]",3,28,15,9,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of England,"[""bankofengland.co.uk""]","[""Central banks / monetary policy / financial stability""]",3,28,19,11,8,8,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of Israel,"[""boi.org.il""]","[""Central banks / monetary policy / financial stability""]",1,10,11,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of Japan,"[""boj.or.jp""]","[""Central banks / monetary policy / financial stability""]",3,23,17,11,11,11,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bank of Korea,"[""bok.or.kr""]","[""Central banks / monetary policy / financial stability""]",1,10,16,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Banque de France,"[""banque-france.fr""]","[""Central banks / monetary policy / financial stability""]",1,10,13,8,8,8,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Barclays,"[""barclays.com""]","[""Sell-side / bank economics and strategy""]",1,7,8,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BCA Research,"[""bcaresearch.com""]","[""Independent economics / industry / thematic research""]",1,7,5,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BCG,"[""bcg.com""]","[""Independent economics / industry / thematic research""]",1,10,10,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+bfinance,"[""bfinance.com""]","[""Institutional consultants / pension / OCIO""]",1,8,8,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BIS,"[""bis.org""]","[""Multilateral / policy / regulation / macroeconomics""]",3,28,52,21,4,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BlackRock,"[""blackrock.com""]","[""Asset management / capital allocation""]",3,28,19,8,6,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BlackRock Investment Institute,[],[],0,0,9,2,2,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BlackRock systematic,"[""blackrock.com""]","[""Quantitative / systematic / factor investing""]",1,6,7,2,2,2,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Blackstone,"[""blackstone.com""]","[""Private credit / alternatives / real assets""]",1,8,10,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bloomberg,"[""bloomberg.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,9,9,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BMO Economics,"[""economics.bmo.com""]","[""Sell-side / bank economics and strategy""]",1,6,6,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+BNP Paribas,"[""economic-research.bnpparibas.com""]","[""Sell-side / bank economics and strategy""]",3,28,25,7,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Boston Fed,"[""bostonfed.org""]","[""Central banks / monetary policy / financial stability""]",1,7,7,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Bridgewater,[],[],0,0,2,2,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Brookfield,"[""brookfield.com""]","[""Private credit / alternatives / real assets""]",1,7,7,5,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Callan,"[""callan.com""]","[""Institutional consultants / pension / OCIO""]",3,28,6,2,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Cambridge Associates,"[""cambridgeassociates.com""]","[""Institutional consultants / pension / OCIO""]",3,16,12,9,6,6,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Capital Economics,"[""capitaleconomics.com""]","[""Independent economics / industry / thematic research""]",1,6,8,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Capital Group,"[""capitalgroup.com""]","[""Asset management / capital allocation""]",3,20,11,1,1,1,1,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Cboe,"[""cboe.com""]","[""Derivatives / volatility / market infrastructure / index research""]",3,27,27,19,9,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CBRE,"[""cbre.com""]","[""Private credit / alternatives / real assets""]",3,28,20,7,4,3,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CEMFI,"[""cemfi.es""]","[""Academic finance / research repositories""]",1,8,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CEPR,"[""cepr.org""]","[""Academic finance / research repositories""]",1,10,10,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Cerulli Associates,"[""cerulli.com""]","[""Independent economics / industry / thematic research""]",1,10,10,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CFA Institute,"[""cfainstitute.org""]","[""Institutional consultants / pension / OCIO""]",3,28,23,16,16,16,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CFA Research Foundation,"[""cfainstitute.org""]","[""Quantitative / systematic / factor investing""]",3,22,13,7,7,7,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CFTC,"[""cftc.gov""]","[""Multilateral / policy / regulation / macroeconomics""]",1,7,12,7,7,7,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Chicago Booth,"[""chicagobooth.edu""]","[""Academic finance / research repositories""]",1,8,8,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Chicago Fed,"[""chicagofed.org""]","[""Central banks / monetary policy / financial stability""]",1,10,13,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Citi,"[""citigroup.com""]","[""Sell-side / bank economics and strategy""]",3,25,12,6,4,1,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Cliffwater,"[""cliffwater.com""]","[""Private credit / alternatives / real assets""]",1,7,10,6,3,1,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+CME Group,"[""cmegroup.com""]","[""Derivatives / volatility / market infrastructure / index research""]",3,25,33,21,7,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Columbia Business School,"[""columbia.edu""]","[""Academic finance / research repositories""]",1,10,11,2,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Conference Board,"[""conference-board.org""]","[""Independent economics / industry / thematic research""]",3,28,11,2,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Cushman & Wakefield,"[""cushmanwakefield.com""]","[""Private credit / alternatives / real assets""]",1,6,6,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+D. E. Shaw,"[""deshaw.com""]","[""Quantitative / systematic / factor investing""]",1,8,7,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Deloitte,"[""deloitte.com""]","[""Independent economics / industry / thematic research""]",1,7,8,7,7,7,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Deutsche Bank,"[""db.com""]","[""Sell-side / bank economics and strategy""]",3,16,11,1,1,1,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Deutsche Bundesbank,"[""bundesbank.de""]","[""Central banks / monetary policy / financial stability""]",1,10,12,7,7,7,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Dimensional,"[""dimensional.com""]","[""Quantitative / systematic / factor investing""]",3,23,15,9,6,5,1,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+DTCC,"[""dtcc.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,7,10,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+DWS,"[""dws.com""]","[""Asset management / capital allocation""]",1,6,6,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+EBRD,"[""ebrd.com""]","[""Multilateral / policy / regulation / macroeconomics""]",1,9,10,7,7,7,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ECB,"[""ecb.europa.eu""]","[""Central banks / monetary policy / financial stability""]",3,27,20,19,8,8,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Economist Intelligence Unit,"[""eiu.com""]","[""Independent economics / industry / thematic research""]",1,9,10,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+EDHEC-Risk Institute,"[""edhec.edu""]","[""Quantitative / systematic / factor investing""]",1,7,6,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+EIA,"[""eia.gov""]","[""Commodities / energy / agriculture / natural resources""]",1,10,279,267,7,7,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Energy Institute,"[""energyinst.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,11,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ESMA,"[""esma.europa.eu""]","[""Multilateral / policy / regulation / macroeconomics""]",3,20,21,11,7,5,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Eurex,"[""eurex.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,6,3,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+European Banking Authority,"[""eba.europa.eu""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+EY,"[""ey.com""]","[""Independent economics / industry / thematic research""]",1,8,4,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FactSet,"[""factset.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,10,7,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FAO,"[""fao.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Federal Reserve,[],[],0,0,11,8,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Federal Reserve Bank of New York,[],[],0,0,1,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Federal Reserve Board,"[""federalreserve.gov""]","[""Central banks / monetary policy / financial stability""]",3,28,35,22,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FIA,"[""fia.org""]","[""Derivatives / volatility / market infrastructure / index research""]",1,10,10,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Fidelity,"[""fidelity.com""]","[""Asset management / capital allocation""]",1,10,18,7,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Fidelity Institutional,[],[],0,0,11,2,0,0,2,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Financial Stability Board,"[""fsb.org""]","[""Multilateral / policy / regulation / macroeconomics""]",3,28,15,7,5,3,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FINRA,[],[],0,0,1,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Fitch Ratings,"[""fitchratings.com""]","[""Credit / fixed income / rating agencies""]",3,23,16,4,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Franklin Templeton,"[""franklintempleton.com""]","[""Asset management / capital allocation""]",1,9,6,1,1,1,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FTSE Russell,[],[],0,0,10,5,2,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+FTSE Russell / LSEG,"[""lseg.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,10,11,7,7,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+GMO,"[""gmo.com""]","[""Quantitative / systematic / factor investing""]",1,9,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Goldman Sachs,"[""goldmansachs.com""]","[""Sell-side / bank economics and strategy""]",3,28,28,16,3,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Goldman Sachs Asset Management,[],[],0,0,2,2,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Green Street,"[""greenstreet.com""]","[""Private credit / alternatives / real assets""]",1,10,7,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Hamilton Lane,"[""hamiltonlane.com""]","[""Private credit / alternatives / real assets""]",1,10,11,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Harvard,"[""harvard.edu""]","[""Academic finance / research repositories""]",1,10,12,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Hong Kong Monetary Authority,"[""hkma.gov.hk""]","[""Central banks / monetary policy / financial stability""]",1,6,6,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+HSBC,"[""hsbc.com""]","[""Sell-side / bank economics and strategy""]",1,8,10,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ICE,"[""ice.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,10,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ICMA,"[""icmagroup.org""]","[""Credit / fixed income / rating agencies""]",3,18,36,26,10,8,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+IEA,"[""iea.org""]","[""Commodities / energy / agriculture / natural resources""]",3,28,13,5,3,3,2,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+IMF,"[""imf.org""]","[""Multilateral / policy / regulation / macroeconomics""]",3,28,79,9,4,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Independent Economics,[],[],0,0,5,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ING,[],[],0,0,12,5,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+INREV,"[""inrev.org""]","[""Private credit / alternatives / real assets""]",1,8,10,8,8,8,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Inter-American Development Bank,"[""iadb.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,7,8,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+International Copper Study Group,"[""icsg.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,11,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+International Grain Council,"[""igc.int""]","[""Commodities / energy / agriculture / natural resources""]",1,6,6,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Invesco,"[""invesco.com""]","[""Asset management / capital allocation""]",3,25,12,9,7,5,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Investment Company Institute,"[""ici.org""]","[""Independent economics / industry / thematic research""]",1,10,35,23,10,10,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+IOSCO,"[""iosco.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,5,4,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+IRENA,"[""irena.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,7,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+ISDA,"[""isda.org""]","[""Derivatives / volatility / market infrastructure / index research""]",3,28,28,16,4,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+J.P. Morgan,"[""jpmorgan.com""]","[""Sell-side / bank economics and strategy""]",1,8,15,6,2,2,2,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+J.P. Morgan Asset Management,"[""am.jpmorgan.com""]","[""Asset management / capital allocation""]",3,28,19,13,4,4,2,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Janus Henderson,"[""janushenderson.com""]","[""Asset management / capital allocation""]",1,10,8,1,1,1,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+JLL,"[""jll.com""]","[""Private credit / alternatives / real assets""]",3,28,9,3,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+KBRA,"[""kbra.com""]","[""Credit / fixed income / rating agencies""]",1,10,15,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+KKR,"[""kkr.com""]","[""Private credit / alternatives / real assets""]",3,24,16,10,8,8,1,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+KPMG,"[""kpmg.com""]","[""Independent economics / industry / thematic research""]",1,8,7,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Lazard Asset Management,"[""lazardassetmanagement.com""]","[""Asset management / capital allocation""]",1,7,7,4,4,4,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Loomis Sayles,"[""loomissayles.com""]","[""Credit / fixed income / rating agencies""]",1,6,5,3,3,3,2,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+LSE,"[""lse.ac.uk""]","[""Academic finance / research repositories""]",1,8,9,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+M&G,"[""mandg.com""]","[""Asset management / capital allocation""]",1,7,5,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Man Group,"[""man.com""]","[""Quantitative / systematic / factor investing""]",1,7,17,5,0,0,2,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+McKinsey,"[""mckinsey.com""]","[""Private credit / alternatives / real assets""]",3,28,6,2,2,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Mercer,"[""mercer.com""]","[""Institutional consultants / pension / OCIO""]",3,19,7,6,6,6,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+MetLife Investment Management,"[""investments.metlife.com""]","[""Credit / fixed income / rating agencies""]",1,6,8,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+MIT Sloan,"[""mit.edu""]","[""Academic finance / research repositories""]",1,10,10,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Monetary Authority of Singapore,"[""mas.gov.sg""]","[""Central banks / monetary policy / financial stability""]",1,9,8,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Moody's,[],[],0,0,3,3,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Moody’s,"[""moodys.com""]","[""Credit / fixed income / rating agencies""]",3,18,16,9,8,8,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Morgan Stanley,"[""morganstanley.com""]","[""Sell-side / bank economics and strategy""]",1,6,12,9,4,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Morgan Stanley Investment Management,[],[],0,0,1,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Morningstar,"[""morningstar.com""]","[""Independent economics / industry / thematic research""]",1,10,9,4,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Morningstar DBRS,"[""dbrs.morningstar.com""]","[""Credit / fixed income / rating agencies""]",1,6,7,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+MSCI,"[""msci.com""]","[""Quantitative / systematic / factor investing""]",3,28,27,7,3,3,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+MUFG,"[""mufgresearch.com""]","[""Sell-side / bank economics and strategy""]",1,10,10,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Nareit,"[""reit.com""]","[""Private credit / alternatives / real assets""]",1,10,11,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Nasdaq,"[""nasdaq.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,7,14,5,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NatWest,"[""natwest.com""]","[""Sell-side / bank economics and strategy""]",1,9,9,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NBER,"[""nber.org""]","[""Academic finance / research repositories""]",3,27,30,9,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NEAM,[],[],0,0,1,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Ned Davis Research,"[""ndr.com""]","[""Independent economics / industry / thematic research""]",1,7,8,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NEPC,"[""nepc.com""]","[""Institutional consultants / pension / OCIO""]",1,6,4,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Neuberger Berman,"[""nb.com""]","[""Asset management / capital allocation""]",1,7,6,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+New York Fed,"[""newyorkfed.org""]","[""Central banks / monetary policy / financial stability""]",3,28,13,9,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Nomura,"[""nomura.com""]","[""Sell-side / bank economics and strategy""]",1,7,4,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Norges Bank,"[""norges-bank.no""]","[""Central banks / monetary policy / financial stability""]",1,10,12,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Northern Trust Asset Management,"[""northerntrust.com""]","[""Asset management / capital allocation""]",1,7,7,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Nuveen,"[""nuveen.com""]","[""Private credit / alternatives / real assets""]",1,9,13,3,0,0,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NYSE,"[""nyse.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,6,13,7,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+NYU Stern,"[""stern.nyu.edu""]","[""Academic finance / research repositories""]",1,8,10,7,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Oaktree,"[""oaktreecapital.com""]","[""Private credit / alternatives / real assets""]",1,6,7,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+OCC,"[""theocc.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,8,11,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+OECD,"[""oecd.org""]","[""Multilateral / policy / regulation / macroeconomics""]",3,20,10,5,1,1,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+OECD pensions,"[""oecd.org""]","[""Institutional consultants / pension / OCIO""]",1,7,7,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Office of Financial Research,"[""financialresearch.gov""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,9,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+OFR,[],[],0,0,5,3,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Oliver Wyman,"[""oliverwyman.com""]","[""Independent economics / industry / thematic research""]",1,6,5,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+OPEC,"[""opec.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,11,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Oxford Economics,"[""oxfordeconomics.com""]","[""Independent economics / industry / thematic research""]",1,7,20,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Partners Group,"[""partnersgroup.com""]","[""Private credit / alternatives / real assets""]",1,8,6,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+PGIM,"[""pgim.com""]","[""Asset management / capital allocation""]",3,24,13,4,3,3,5,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+PIMCO,"[""pimco.com""]","[""Asset management / capital allocation"",""Credit / fixed income / rating agencies""]",6,40,18,6,1,1,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+PineBridge,[],[],0,0,1,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+PitchBook,"[""pitchbook.com""]","[""Private credit / alternatives / real assets""]",1,9,23,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Preqin,"[""preqin.com""]","[""Private credit / alternatives / real assets""]",1,10,12,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Princeton,"[""princeton.edu""]","[""Academic finance / research repositories""]",1,10,14,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Principal Asset Management,"[""principalam.com""]","[""Asset management / capital allocation""]",1,10,10,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+PwC,"[""pwc.com""]","[""Independent economics / industry / thematic research""]",1,8,10,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Qontigo / STOXX,"[""stoxx.com""]","[""Quantitative / systematic / factor investing""]",1,7,10,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+RBC,[],[],0,0,1,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+RBC Economics,"[""rbc.com""]","[""Sell-side / bank economics and strategy""]",3,18,12,9,8,4,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Research Affiliates,"[""researchaffiliates.com""]","[""Quantitative / systematic / factor investing""]",3,18,10,10,4,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Reserve Bank of Australia,"[""rba.gov.au""]","[""Central banks / monetary policy / financial stability""]",1,10,13,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Reserve Bank of India,"[""rbi.org.in""]","[""Central banks / monetary policy / financial stability""]",1,7,7,1,1,1,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Reserve Bank of New Zealand,"[""rbnz.govt.nz""]","[""Central banks / monetary policy / financial stability""]",1,7,6,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+RIA Advisors,[],[],0,0,12,2,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Robeco,"[""robeco.com""]","[""Asset management / capital allocation""]",3,20,9,6,6,6,2,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Russell Investments,"[""russellinvestments.com""]","[""Asset management / capital allocation""]",1,8,7,5,5,5,2,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+S&P Dow Jones Indices,"[""spglobal.com""]","[""Derivatives / volatility / market infrastructure / index research""]",1,10,18,7,4,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+S&P Global,[],[],0,0,6,6,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+S&P Global Ratings,"[""spglobal.com""]","[""Credit / fixed income / rating agencies""]",3,28,21,9,7,5,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+San Francisco Fed,"[""frbsf.org""]","[""Central banks / monetary policy / financial stability""]",1,10,11,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Savills,"[""savills.com""]","[""Private credit / alternatives / real assets""]",1,6,5,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Schroders,"[""schroders.com""]","[""Asset management / capital allocation""]",3,19,8,7,7,7,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Scientific Beta,"[""scientificbeta.com""]","[""Quantitative / systematic / factor investing""]",1,9,7,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Scope Ratings,"[""scoperatings.com""]","[""Credit / fixed income / rating agencies""]",1,6,7,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Scotiabank Economics,"[""scotiabank.com""]","[""Sell-side / bank economics and strategy""]",1,8,8,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+SEC DERA,"[""sec.gov""]","[""Multilateral / policy / regulation / macroeconomics""]",1,5,12,4,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+SIFMA,"[""sifma.org""]","[""Credit / fixed income / rating agencies""]",1,10,14,9,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Société Générale,"[""societegenerale.com""]","[""Sell-side / bank economics and strategy""]",1,7,11,5,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+SSRN / author preprint,[],[],0,0,2,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+St. Louis Fed,"[""stlouisfed.org""]","[""Central banks / monetary policy / financial stability""]",1,7,8,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Standard Chartered,"[""sc.com""]","[""Sell-side / bank economics and strategy""]",1,9,8,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Stanford,"[""stanford.edu""]","[""Academic finance / research repositories""]",1,10,10,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+State Street,"[""ssga.com""]","[""Asset management / capital allocation""]",3,28,14,7,4,3,1,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+StepStone,"[""stepstonegroup.com""]","[""Private credit / alternatives / real assets""]",1,6,5,5,5,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+StepStone Group,[],[],0,0,3,2,1,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Sveriges Riksbank,"[""riksbank.se""]","[""Central banks / monetary policy / financial stability""]",1,9,8,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Swiss National Bank,"[""snb.ch""]","[""Central banks / monetary policy / financial stability""]",1,8,12,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+T. Rowe Price,"[""troweprice.com""]","[""Asset management / capital allocation""]",1,10,12,8,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+TD Economics,"[""economics.td.com""]","[""Sell-side / bank economics and strategy""]",1,10,10,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Two Sigma,"[""twosigma.com""]","[""Quantitative / systematic / factor investing""]",1,6,6,5,5,5,1,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+UBS,"[""ubs.com""]","[""Sell-side / bank economics and strategy""]",1,7,18,8,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+UNCTAD,"[""unctad.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,6,2,2,2,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+University of Pennsylvania,[],[],0,0,1,1,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+USDA,[],[],0,0,12,8,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+USDA ERS,"[""ers.usda.gov""]","[""Commodities / energy / agriculture / natural resources""]",3,26,15,9,9,9,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+USGS,"[""usgs.gov""]","[""Commodities / energy / agriculture / natural resources""]",1,10,9,3,3,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Vanguard,"[""vanguard.com""]","[""Asset management / capital allocation""]",3,27,20,11,4,2,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Wellington Management,"[""wellington.com""]","[""Asset management / capital allocation""]",1,7,9,7,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Wells Fargo,"[""wellsfargo.com""]","[""Sell-side / bank economics and strategy""]",1,8,10,4,4,3,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Western Asset,"[""westernasset.com""]","[""Credit / fixed income / rating agencies""]",1,6,5,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Wharton,"[""upenn.edu""]","[""Academic finance / research repositories""]",1,7,7,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Wilshire,"[""wilshire.com""]","[""Institutional consultants / pension / OCIO""]",1,10,10,0,0,0,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+World Bank,"[""worldbank.org""]","[""Multilateral / policy / regulation / macroeconomics""]",3,28,33,17,10,10,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+World Federation of Exchanges,"[""world-exchanges.org""]","[""Derivatives / volatility / market infrastructure / index research""]",1,9,13,9,9,9,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+World Gold Council,"[""gold.org""]","[""Commodities / energy / agriculture / natural resources""]",1,10,8,4,4,4,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+World Steel Association,"[""worldsteel.org""]","[""Commodities / energy / agriculture / natural resources""]",1,8,8,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+WTO,"[""wto.org""]","[""Multilateral / policy / regulation / macroeconomics""]",1,10,10,6,6,6,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+WTW,"[""wtwco.com""]","[""Institutional consultants / pension / OCIO""]",1,8,9,5,5,5,0,[],BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
+Yardeni Research,"[""yardeni.com""]","[""Independent economics / industry / thematic research""]",3,24,27,19,9,5,0,"[""2006-2015"",""2016-2020""]",BOUNDED_QUERY_AND_SELECTED_PAGE_EXPANSION_NOT_EXHAUSTIVE
